@@ -3,13 +3,13 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:090D18,45:24132F,100:8F382C&height=230&section=header&text=OPENHEIMER&fontSize=58&fontColor=F7F3EE&fontAlignY=42&desc=DEVELOPMENT%20%2F%2F%20DIGITAL%20DESIGN&descSize=14&descAlignY=63&descColor=D8C9C2" width="100%" />
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="64" height="64" alt="Python" />
-  <img src="https://cdn.simpleicons.org/claudecode/D97757" width="64" height="64" alt="Claude Code" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="64" height="64" alt="Linux" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nixos/nixos-original.svg" width="64" height="64" alt="NixOS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="64" height="64" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg" width="64" height="64" alt="Kali Linux / Red Team" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="64" height="64" alt="Node.js" />
+  <img src="https://cdn.simpleicons.org/python/3776AB" width="72" height="72" alt="Python" />
+  <img src="https://cdn.simpleicons.org/claudecode/D97757" width="72" height="72" alt="Claude Code" />
+  <img src="https://cdn.simpleicons.org/linux/FCC624" width="72" height="72" alt="Linux" />
+  <img src="https://cdn.simpleicons.org/nixos/5277C3" width="72" height="72" alt="NixOS" />
+  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="72" height="72" alt="JavaScript" />
+  <img src="https://cdn.simpleicons.org/kalilinux/557C94" width="72" height="72" alt="Red Team" />
+  <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="72" height="72" alt="Node.js" />
 </p>
 
 ### Independent Developer · Digital Designer
