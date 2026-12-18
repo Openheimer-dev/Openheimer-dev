@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:090D18,45:24132F,100:8F382C&height=230&section=header&text=OPENHEIMER&fontSize=58&fontColor=F7F3EE&fontAlignY=42&desc=DEVELOPMENT%20%2F%2F%20DIGITAL%20DESIGN&descSize=14&descAlignY=63&descColor=D8C9C2" width="100%" />
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,openai,linux,nix,js,kali,nodejs&theme=dark" alt="Python, AI, Linux, NixOS, JavaScript, Red Team e Node.js" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,linux,nix,js,kali,nodejs&theme=dark" alt="Python, AI, Linux, NixOS, JavaScript, Red Team e Node.js" />
 </p>
 
 ### Independent Developer · Digital Designer
