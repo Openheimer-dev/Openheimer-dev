@@ -3,13 +3,13 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:090D18,45:24132F,100:8F382C&height=230&section=header&text=OPENHEIMER&fontSize=58&fontColor=F7F3EE&fontAlignY=42&desc=DEVELOPMENT%20%2F%2F%20DIGITAL%20DESIGN&descSize=14&descAlignY=63&descColor=D8C9C2" width="100%" />
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="64" height="64" alt="Python" />
-  <img src="https://cdn.simpleicons.org/claudecode/D97757" width="64" height="64" alt="Claude Code" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="64" height="64" alt="Linux" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nixos/nixos-original.svg" width="64" height="64" alt="NixOS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="64" height="64" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kalilinux/kalilinux-original.svg" width="64" height="64" alt="Kali Linux / Red Team" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="64" height="64" alt="Node.js" />
+  <img src="./assets/icons/python.svg" width="64" height="64" alt="Python" />
+  <img src="./assets/icons/claude-code.svg" width="64" height="64" alt="Claude Code" />
+  <img src="./assets/icons/linux.svg" width="64" height="64" alt="Linux" />
+  <img src="./assets/icons/nixos.svg" width="64" height="64" alt="NixOS" />
+  <img src="./assets/icons/javascript.svg" width="64" height="64" alt="JavaScript" />
+  <img src="./assets/icons/kali.svg" width="64" height="64" alt="Red Team" />
+  <img src="./assets/icons/nodejs.svg" width="64" height="64" alt="Node.js" />
 </p>
 
 ### Independent Developer · Digital Designer
