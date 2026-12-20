@@ -10,6 +10,7 @@
   &nbsp;&nbsp;&nbsp;<img src="./assets/icons/linux-logo.svg" width="64" height="64" alt="Linux" />
   &nbsp;&nbsp;&nbsp;<img src="./assets/icons/nixos-logo.svg" width="64" height="64" alt="NixOS" />
   &nbsp;&nbsp;&nbsp;<img src="./assets/icons/javascript-logo.svg" width="64" height="64" alt="JavaScript" />
+  &nbsp;&nbsp;&nbsp;<img src="./assets/icons/typescript-logo.svg" width="64" height="64" alt="TypeScript" />
   &nbsp;&nbsp;&nbsp;<img src="./assets/icons/kali-logo.svg" width="64" height="64" alt="Red Team" />
   &nbsp;&nbsp;&nbsp;<img src="./assets/icons/nodejs-logo.svg" width="64" height="64" alt="Node.js" />
 </p>
