@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/openheimer-banner.gif" width="85%" alt="Openheimer animated banner" />
+<img src="./assets/_.jpeg" width="100%" alt="Openheimer banner" />
 
 <p>
   <img src="./assets/icons/python-logo.svg" width="64" height="64" alt="Python" />
