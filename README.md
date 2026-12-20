@@ -2,6 +2,8 @@
 
 <img src="./assets/openheimer-banner-transparent.svg" width="100%" alt="Openheimer banner with transparent background and white rounded border" />
 
+<p>&nbsp;</p>
+
 <p>
   <img src="./assets/icons/python-logo.svg" width="64" height="64" alt="Python" />
   &nbsp;&nbsp;&nbsp;<img src="./assets/icons/claude-code-logo.svg" width="64" height="64" alt="Claude Code" />
