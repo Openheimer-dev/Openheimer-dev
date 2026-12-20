@@ -22,6 +22,16 @@ Websites, digital products and experiences for businesses in Brazil and worldwid
 
 ---
 
+### 🎓 Certifications
+
+<div align="center">
+  <a href="https://www.netacad.com/recognitions/verify/316841cb-3533-45c1-a44c-1a38ff5bfa8d"><img src="./assets/certificates/cisco-card.svg" width="32%" alt="Cisco Networking Academy — Introduction to Cybersecurity" /></a>
+  <a href="https://academy.claude.com/verify/ddee57d3552257c290b780bbfa81ce61"><img src="./assets/certificates/claude-code-101-card.svg" width="32%" alt="Claude Code 101 — verify badge" /></a>
+  <a href="https://learn.microsoft.com/users/migueldecassioopenheimer-5131/achievements"><img src="./assets/certificates/microsoft-learn-card.svg" width="32%" alt="Microsoft Learn achievements" /></a>
+</div>
+
+**PDF copies:** [Cisco](./assets/certificates/cisco-introducao-a-ciberseguranca.pdf) · [Claude Code 101](./assets/certificates/claude-code-101.pdf) · [Data Analysis](./assets/certificates/analise-de-dados.pdf) · [Learn 01](./assets/certificates/microsoft-learn-achievement-01.pdf) · [Learn 02](./assets/certificates/microsoft-learn-achievement-02.pdf) · [Learn 03](./assets/certificates/microsoft-learn-achievement-03.pdf) · [AI 01](./assets/certificates/microsoft-learn-ai-01.pdf) · [AI 02](./assets/certificates/microsoft-learn-ai-02.pdf) · [AI 03](./assets/certificates/microsoft-learn-ai-03.pdf) · [AI 04](./assets/certificates/microsoft-learn-ai-04.pdf)
+
 ### 🚀 Featured work
 
 - **[GStudy](https://github.com/Openheimer-dev/GStudy)** — Learning platform.
