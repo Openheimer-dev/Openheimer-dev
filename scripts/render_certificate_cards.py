@@ -64,6 +64,16 @@ for name in FILES:
 
     with Image.open(source) as opened:
         original = ImageOps.exif_transpose(opened).convert("RGB")
+
+        # Claude Academy previews append a separate white verification URL
+        # strip beneath the actual badge. Keep the badge image only; the
+        # README card itself remains linked to the official verification page.
+        if name in {"claude-101", "claude-code-101"}:
+            footer_height = round(original.height * 0.058)
+            original = original.crop(
+                (0, 0, original.width, original.height - footer_height)
+            )
+
         bounds = certificate_bounds(original, name)
         cropped = original.crop(bounds)
 
