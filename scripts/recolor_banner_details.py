@@ -17,15 +17,26 @@ def main() -> None:
     # Keep the original white artwork in the luminance mask so the existing
     # transparency and dot geometry remain exactly the same. Recolor only
     # the visible hand illustration.
-    image_tags = list(re.finditer(r"<image\\b[^>]*/>", svg, flags=re.DOTALL))
+    image_tags = []
+    cursor = 0
+    while True:
+        start = svg.find("<image ", cursor)
+        if start < 0:
+            break
+        end = svg.find("/>", start)
+        if end < 0:
+            raise RuntimeError("Found an unterminated SVG image tag.")
+        image_tags.append((start, end + 2, svg[start:end + 2]))
+        cursor = end + 2
+
     visible = next(
-        (match for match in image_tags if 'clip-path="url(#banner-rounded)"' in match.group(0)),
+        (item for item in image_tags if 'clip-path="url(#banner-rounded)"' in item[2]),
         None,
     )
     if visible is None:
         raise RuntimeError("Could not find the visible rounded-banner image.")
 
-    tag = visible.group(0)
+    visible_start, visible_end, tag = visible
     match = re.search(r"data:image/jpeg;base64,([A-Za-z0-9+/=]+)", tag)
     if match is None:
         # Already recolored to PNG — keep the operation idempotent.
@@ -54,7 +65,7 @@ def main() -> None:
     png_b64 = base64.b64encode(output.getvalue()).decode("ascii")
 
     updated_tag = tag.replace(match.group(0), "data:image/png;base64," + png_b64)
-    updated_svg = svg[:visible.start()] + updated_tag + svg[visible.end():]
+    updated_svg = svg[:visible_start] + updated_tag + svg[visible_end:]
     SVG_PATH.write_text(updated_svg, encoding="utf-8")
     print(f"Recolored visible hand details to #E8D8BD ({image.width}x{image.height}); mask and border preserved.")
 
