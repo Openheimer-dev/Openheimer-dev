@@ -69,7 +69,7 @@ for name in FILES:
         # strip beneath the actual badge. Keep the badge image only; the
         # README card itself remains linked to the official verification page.
         if name in {"claude-101", "claude-code-101"}:
-            footer_height = round(original.height * 0.058)
+            footer_height = round(original.height * 0.075)
             original = original.crop(
                 (0, 0, original.width, original.height - footer_height)
             )
