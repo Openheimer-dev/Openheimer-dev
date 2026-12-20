@@ -52,8 +52,6 @@ Websites, digital products and experiences for businesses in Brazil and worldwid
   <a href="https://learn.microsoft.com/users/migueldecassioopenheimer-5131/achievements"><img src="./assets/certificates/rendered/ms-nuvem-computacao.webp" width="23%" alt="Microsoft Learn — Cloud computing" /></a>
 </p>
 
-**PDF originals:** [Cisco](./assets/certificates/cisco-introducao-a-ciberseguranca.pdf) · [Claude Code 101](./assets/certificates/claude-code-101.pdf) · [Data Analysis](./assets/certificates/analise-de-dados.pdf) · [Learn 01](./assets/certificates/microsoft-learn-achievement-01.pdf) · [Learn 02](./assets/certificates/microsoft-learn-achievement-02.pdf) · [Learn 03](./assets/certificates/microsoft-learn-achievement-03.pdf) · [AI 01](./assets/certificates/microsoft-learn-ai-01.pdf) · [AI 02](./assets/certificates/microsoft-learn-ai-02.pdf) · [AI 03](./assets/certificates/microsoft-learn-ai-03.pdf) · [AI 04](./assets/certificates/microsoft-learn-ai-04.pdf)
-
 ### 🚀 Featured work
 
 - **[GStudy](https://github.com/Openheimer-dev/GStudy)** — Learning platform.
