@@ -25,13 +25,11 @@ Websites, digital products and experiences for businesses in Brazil and worldwid
 ### 🚀 Featured work
 
 - **[GStudy](https://github.com/Openheimer-dev/GStudy)** — Learning platform.
-- **[OpenTec](https://github.com/Openheimer-dev/Opentec)** — Website for an IT services company.
-- **[Rosso Cucina Italiana](https://github.com/Openheimer-dev/rosso-cucina-italiana)** — Restaurant website.
 - **[Openheimer](https://openheimer.vercel.app)** — My portfolio and digital studio.
 
 ### 🎨 Templates
 
-[ Aura Barbershop ](https://github.com/Openheimer-dev/aura-barbershop) · [ Maison Aurelle ](https://github.com/Openheimer-dev/Template-Salon) · [ Dentist ](https://github.com/Openheimer-dev/Dentist) · [ ATELIER ](https://github.com/Openheimer-dev/openpage-template-atelier) · [ NOIR ](https://github.com/Openheimer-dev/openpage-template-noir) · [ Café ](https://github.com/Openheimer-dev/Template-Coffe) · [ Bakery ](https://github.com/Openheimer-dev/Template-padaria) · [ Barbershop Booking ](https://github.com/Openheimer-dev/template-barbearia-cliente)
+[ Aura Barbershop ](https://github.com/Openheimer-dev/aura-barbershop) · [ Maison Aurelle ](https://github.com/Openheimer-dev/Template-Salon) · [ Dentist ](https://github.com/Openheimer-dev/Dentist) · [ ATELIER ](https://github.com/Openheimer-dev/openpage-template-atelier) · [ NOIR ](https://github.com/Openheimer-dev/openpage-template-noir) · [ Café ](https://github.com/Openheimer-dev/Template-Coffe) · [ Bakery ](https://github.com/Openheimer-dev/Template-padaria) · [ Barbershop Booking ](https://github.com/Openheimer-dev/template-barbearia-cliente) · [OpenTec](https://github.com/Openheimer-dev/Opentec) · [Rosso Cucina Italiana](https://github.com/Openheimer-dev/rosso-cucina-italiana)
 
 ---
 
