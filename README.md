@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/openheimer-banner-transparent.svg" width="100%" alt="Openheimer banner with transparent background and white rounded border" />
+<img src="./assets/openheimer-banner-beige.svg" width="100%" alt="Openheimer banner with beige hand details and rounded beige border" />
 
 <p>&nbsp;</p>
 
